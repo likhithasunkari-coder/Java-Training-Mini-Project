@@ -1,0 +1,24 @@
+# Compiled class files
+*.class
+bin/
+out/
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+
+# Build tools
+target/
+build/
+
+# Logs and exported invoices
+*.log
+invoice_order_*.txt
+
+# OS files
+.DS_Store
+Thumbs.db
